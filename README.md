@@ -33,7 +33,7 @@ First, make sure you have the latest version of Poetry installed. If it's not in
 
 Clone the project repository to your computer:
 
-```git clone git@github.com:onSTRANN1Y/python-project-49.git```
+```git clone git@github.com:onSTRANN1Y/brain_games.git```
 
 Navigate to the cloned repository:
 
